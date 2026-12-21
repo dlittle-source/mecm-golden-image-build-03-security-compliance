@@ -1,3 +1,4 @@
+
 # MECM Golden Image Build #03 – Security & Compliance
 
 ## Project Overview
@@ -107,6 +108,37 @@ Implementation and validation screenshots are maintained in the `screenshots` di
 Successfully demonstrated a government-style Windows 11 workstation deployment incorporating selected security hardening requirements, compliance assessment, configuration drift detection, and restoration of the approved configuration.
 
 This project was implemented in a personal enterprise lab environment for professional development and technical skills demonstration.
+
+---
+
+## 📘 DemarkoCloud Engineering Guide
+
+### MECM / SCCM Configuration Compliance – Hands-on Engineering Guide
+
+For IT professionals interested in exploring configuration compliance management in greater detail, I have published a 24-page hands-on engineering guide based on practical enterprise lab implementations.
+
+The guide covers:
+
+- Configuration Items and Configuration Baselines
+- Registry-based compliance rules
+- Configuration drift detection
+- Automatic remediation configuration
+- Pilot collection deployments
+- Client-side compliance validation
+- Configuration Manager log analysis using CMTrace
+
+**First Edition | 24 Pages | Digital PDF | $9.99 USD**
+
+A free three-page sample is available for anyone interested in reviewing the material before purchasing.
+
+- [Visit DemarkoCloud and Download Free Sample](https://demarkocloud-site.pages.dev/#store)
+- [Purchase the Engineering Guide](https://payhip.com/b/v8jKr)
+
+The engineering guide is an optional paid resource. This repository's existing project documentation remains freely accessible.
+
+Independent professional training material from DemarkoCloud. Designed for hands-on learning in authorized lab environments. Not an official Microsoft publication.
+
+---
 
 ## Author
 
